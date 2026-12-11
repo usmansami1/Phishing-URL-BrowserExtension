@@ -1,202 +1,135 @@
+# 🛡️ PhishGuard – Phishing URL Detector
+
 <div align="center">
 
-<!-- Animated SVG Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,100:FF4B2B&height=220&section=header&text=🛡️%20Phishing%20URL%20Detector&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Browser%20Extension%20for%20Real-Time%20Phishing%20Protection&descSize=18&descAlignY=55&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,100:FF4B2B&height=200&section=header&text=🛡️%20PhishGuard&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Rule-Based%20Phishing%20URL%20Detection&descSize=18&descAlignY=55" width="100%"/>
 
-<!-- Animated Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF416C&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Protecting+Users+from+Phishing+Attacks+🔒;Real-Time+URL+Analysis+%26+Detection+🔍;AI-Powered+Browser+Security+🤖" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF416C&center=true&vCenter=true&width=600&height=50&lines=Detect+Suspicious+URLs;131+Heuristic+Rules+Across+11+Stages;Browse+Smarter.+Stay+Safer." alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<!-- Badges -->
-![GitHub repo size](https://img.shields.io/github/repo-size/usmansami1/Phishing-URL-BrowserExtension?style=for-the-badge&color=FF416C&labelColor=1a1a2e)
-![GitHub contributors](https://img.shields.io/github/contributors/usmansami1/Phishing-URL-BrowserExtension?style=for-the-badge&color=FF4B2B&labelColor=1a1a2e)
-![GitHub last commit](https://img.shields.io/github/last-commit/usmansami1/Phishing-URL-BrowserExtension?style=for-the-badge&color=FF6B6B&labelColor=1a1a2e)
-![GitHub issues](https://img.shields.io/github/issues/usmansami1/Phishing-URL-BrowserExtension?style=for-the-badge&color=FFA07A&labelColor=1a1a2e)
-
-<br/>
-
-<!-- Animated line -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Chrome Extension](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 </div>
 
-## 🎯 About The Project
+---
 
-> **Phishing URL Browser Extension** is a security-focused browser extension that analyzes URLs in real-time to detect and warn users about potential phishing attacks. Stay safe while browsing — let AI guard your clicks.
+## 🎯 About the Project
 
-<div align="center">
+**PhishGuard** is a rule-based Chrome browser extension that detects potentially dangerous phishing URLs.
 
-```
- ╔══════════════════════════════════════════════════════════════╗
- ║                                                              ║
- ║   🌐  Browse   →   🔍  Analyze   →   🛡️  Protect           ║
- ║                                                              ║
- ║   Real-time URL scanning with machine learning models        ║
- ║   to keep you safe from phishing & malicious websites        ║
- ║                                                              ║
- ╚══════════════════════════════════════════════════════════════╝
-```
+It analyzes website URLs using **131 heuristic rules across 11 detection stages** to identify suspicious patterns, lookalike domains, unusual characters and other potential phishing indicators.
 
-</div>
+The extension provides real-time analysis, risk classifications and warning screens to help users browse more safely.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## ✨ Features
 
-## 🚀 Getting Started
+- Real-time URL monitoring.
+- 131 heuristic detection rules.
+- Lookalike domain and brand impersonation detection.
+- Manual URL scanner.
+- Risk scoring and classification.
+- Detailed detection reasons.
+- Browser toolbar status indicators.
+- Warning screens for potentially risky websites.
 
-### Prerequisites
+### Detection Results
 
-- **Git** installed on your machine
-- A **GitHub** account with repo access
-- **Google Chrome** or any Chromium-based browser
+| Status | Description |
+|---|---|
+| 🟢 SAFE | No significant warning signs detected. |
+| 🟡 SUSPICIOUS | Potentially suspicious URL characteristics found. |
+| 🔴 PHISHING | Strong phishing indicators detected. |
+| ⚪ UNVERIFIED | Unable to confidently classify the URL. |
 
-### 📥 Clone the Repository
+---
+
+## 📸 Screenshots
+
+### Main Extension Interface
+
+![PhishGuard Main Interface](screenshots/main-popup.png)
+
+### Website Detection Results
+
+| SAFE | SUSPICIOUS |
+|---|---|
+| ![Safe Detection](screenshots/safe-detection.png) | ![Suspicious Detection](screenshots/suspicious-detection.png) |
+
+| PHISHING | Manual Scanner |
+|---|---|
+| ![Phishing Detection](screenshots/phishing-detection.png) | ![Manual Scanner](screenshots/manual-scanner.png) |
+
+### Detection Reasons and Warning Screen
+
+| Detection Reasons | Warning Screen |
+|---|---|
+| ![Detection Reasons](screenshots/detection-reasons.png) | ![Warning Screen](screenshots/warning-screen.png) |
+
+---
+
+## 🛠️ Technologies Used
+
+- **JavaScript** – Detection logic and extension functionality.
+- **HTML5** – Interface structure.
+- **CSS3** – Styling and design.
+- **Chrome Extensions API (Manifest V3)** – Browser integration.
+- **Node.js** – Automated testing.
+- **Git & GitHub** – Version control.
+
+---
+
+## 🚀 Installation and Usage
+
+Follow these steps to run PhishGuard in your own Chrome browser.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/usmansami1/Phishing-URL-BrowserExtension.git
 ```
 
-### 🌿 Create Your Own Branch
+### 2. Open Chrome Extensions
 
-> [!IMPORTANT]
-> Every team member **must** create their own branch before making any changes.
+Enter the following address in your Chrome browser:
 
-```bash
-git switch -c yourName
+```text
+chrome://extensions/
 ```
 
-<sup>💡 This will create your own branch locally on your laptop.</sup>
+### 3. Enable Developer Mode
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+Turn on **Developer mode** using the toggle in the top-right corner.
 
-## 🔄 Daily Workflow
+### 4. Load PhishGuard
 
-> [!WARNING]
-> **Always** run these commands before starting to code to stay in sync!
+1. Click **Load unpacked**.
+2. Select the cloned PhishGuard project folder containing `manifest.json`.
+3. Click **Select Folder**.
 
-<details>
-<summary>🔃 <b>Step 1 — Update your local main</b> (click to expand)</summary>
-<br/>
+### 5. Start Browsing
 
-```bash
-# Switch to main branch
-git switch main
+- Pin the PhishGuard extension to your toolbar.
+- Visit a website to see its automatic URL analysis.
+- Click the extension icon to view the detection result.
+- Use the manual scanner to analyze URLs without visiting them.
+- Review warning screens when potentially dangerous URLs are detected.
 
-# Pull the latest changes
-git pull origin main
-```
+**Note:** If you modify the extension's source code, reload it from `chrome://extensions/` to apply the changes.
 
-> This ensures your local `main` is up to date with the remote repository.
-
-</details>
-
-<details>
-<summary>🔀 <b>Step 2 — Sync your branch with main</b> (click to expand)</summary>
-<br/>
-
-```bash
-# Switch back to your branch
-git switch yourName
-
-# Merge latest main into your branch
-git merge main
-```
-
-> ✅ Now you're on your branch and fully up to date!
-
-</details>
-
-<details>
-<summary>📤 <b>Step 3 — Push your changes</b> (click to expand)</summary>
-<br/>
-
-```bash
-# Stage all changes
-git add -A
-
-# Commit with a descriptive message
-git commit -a -m "Added my data in readme"
-
-# Push to your remote branch
-git push -u origin yourName
-```
-
-> After pushing, go to **GitHub** and create a **Pull Request** with details of what changes you've made.
-
-</details>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 👥 Team Members
-
-> [!NOTE]
-> Add your data below and push using the workflow above to confirm you have access!
+---
 
 <div align="center">
 
-| 🧑‍💻 Name | 🎂 Age | 💰 Networth |
-|:--------:|:------:|:-----------:|
-| **Usman** | 19 | $0 |
-| **Baidi** | 20 | $10,000,000 |
-| **Ibrahim** | 19 | $1,000,000,000 |
-| **Anas** | 20 | :) |
+## 🛡️ Browse Smarter. Stay Safer.
+
+**PhishGuard – Helping users identify phishing threats, one URL at a time.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,100:FF4B2B&height=100&section=footer" width="100%"/>
 
 </div>
-
-> [!TIP]
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📋 Pull Request Guidelines
-
-<div align="center">
-
-```
- ┌─────────────────────────────────────────────────┐
- │  📝  After pushing, go to GitHub                │
- │  📋  Create a Pull Request                      │
- │  📄  Add details of what changes you've made    │
- │  ✅  Wait for approval & merge into main        │
- └─────────────────────────────────────────────────┘
-```
-
-</div>
-
-> Later on, the PR will be reviewed and accepted, and your changes will be merged into the `main` branch.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📬 Contact
-
-<div align="center">
-
-For any queries, reach out to the project maintainer:
-
-[![GitHub](https://img.shields.io/badge/usmansami1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usmansami1)
-
-<br/>
-
-**⭐ Star this repo if you find it helpful!**
-
-</div>
-
-<br/>
-
-<!-- Animated Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,100:FF4B2B&height=120&section=footer" width="100%"/>
