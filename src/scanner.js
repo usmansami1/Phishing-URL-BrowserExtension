@@ -381,11 +381,11 @@
     }
 
     if (isSafe) {
-      switchVideo(els.bgVideo, './Citron.mp4');
-      switchVideo(els.panelBgVideo, './blend.mp4');
+      switchVideo(els.bgVideo, './animations/Citron.mp4');
+      switchVideo(els.panelBgVideo, './animations/blend.mp4');
     } else if (useWarningTheme) {
-      switchVideo(els.bgVideo, './spam_bg.mp4');
-      switchVideo(els.panelBgVideo, './spam_central_bg.mp4');
+      switchVideo(els.bgVideo, './animations/spam_bg.mp4');
+      switchVideo(els.panelBgVideo, './animations/spam_central_bg.mp4');
     }
 
     if (els.subtitle) {

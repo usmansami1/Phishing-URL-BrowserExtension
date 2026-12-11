@@ -567,9 +567,9 @@ test('Interface selection enforces 4 internal outcomes (SAFE, SUSPICIOUS, PHISHI
       byId.set(id, createMockElement('div', id));
     }
     const bgVideo = byId.get('bgVideo');
-    bgVideo.querySelector = () => ({ src: './spam_bg.mp4', setAttribute: () => {}, getAttribute: () => './spam_bg.mp4' });
+    bgVideo.querySelector = () => ({ src: './animations/spam_bg.mp4', setAttribute: () => {}, getAttribute: () => './animations/spam_bg.mp4' });
     const panelBgVideo = byId.get('panelBgVideo');
-    panelBgVideo.querySelector = () => ({ src: './spam_central_bg.mp4', setAttribute: () => {}, getAttribute: () => './spam_central_bg.mp4' });
+    panelBgVideo.querySelector = () => ({ src: './animations/spam_central_bg.mp4', setAttribute: () => {}, getAttribute: () => './animations/spam_central_bg.mp4' });
 
     const bodyEl = createMockElement('body');
     bodyEl.classList.add('state-phishing', 'pg-booting');
