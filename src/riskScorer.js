@@ -1,9 +1,3 @@
-/**
- * PhishGuard - Risk Aggregation & Classification Module
- * Aggregates rules evaluated by RuleEngine using configurable thresholds,
- * per-category caps, synergy escalation, and high-priority impersonation floors
- * to avoid double counting and single-feature false positives.
- */
 (function (root, factory) {
   let ruleEngine = root.PhishGuardRuleEngine;
   if (typeof module === 'object' && module.exports && !ruleEngine) {

@@ -1,6 +1,3 @@
-/* src/styles.css - Dark Translucent Cybersecurity Glassmorphism over Video Backgrounds */
-
-/* Ensure root canvas does not obscure background video */
 html,
 body.app-screen {
   background-color: transparent;

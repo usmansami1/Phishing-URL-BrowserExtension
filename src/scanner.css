@@ -1,5 +1,3 @@
-/* src/scanner.css - Inherits shared .extension-panel dimensions & positioning from src/styles.css */
-
 .scanner-body {
   position: relative;
   z-index: 2;

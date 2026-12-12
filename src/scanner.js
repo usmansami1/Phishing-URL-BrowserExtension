@@ -1,8 +1,3 @@
-/**
- * PhishGuard - Manual URL Scanner Controller
- * Reuses the shared detection engine and scoring pipeline while strictly
- * inspecting submitted URLs as text strings without network requests or navigation.
- */
 (function () {
   'use strict';
 
@@ -381,11 +376,11 @@
     }
 
     if (isSafe) {
-      switchVideo(els.bgVideo, './Citron.mp4');
-      switchVideo(els.panelBgVideo, './blend.mp4');
+      switchVideo(els.bgVideo, './animations/Citron.mp4');
+      switchVideo(els.panelBgVideo, './animations/blend.mp4');
     } else if (useWarningTheme) {
-      switchVideo(els.bgVideo, './spam_bg.mp4');
-      switchVideo(els.panelBgVideo, './spam_central_bg.mp4');
+      switchVideo(els.bgVideo, './animations/spam_bg.mp4');
+      switchVideo(els.panelBgVideo, './animations/spam_central_bg.mp4');
     }
 
     if (els.subtitle) {

@@ -1,12 +1,6 @@
-/**
- * PhishGuard - Content Script
- * Monitors top-level page URL transitions (including history back/forward,
- * hash changes, and bfcache restores) and lightweight page form signals.
- */
 (function () {
   'use strict';
 
-  // Top-level frame only
   if (window !== window.top) return;
 
   let lastReportedUrl = '';
@@ -87,10 +81,8 @@
     }
   }
 
-  // Initial URL extraction
   reportCurrentUrl('load');
 
-  // Client-side navigation & bfcache restoration listeners
   window.addEventListener('popstate', function () {
     reportCurrentUrl('popstate');
   });

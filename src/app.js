@@ -1,9 +1,3 @@
-/**
- * PhishGuard Extension - UI State Controller
- * Integrates the live URL detection engine and background service worker
- * with the existing Safe and Phishing full-screen / popup interfaces.
- */
-
 (function () {
   'use strict';
 
@@ -55,16 +49,16 @@
       pageTitle: 'PhishGuard – Phishing Detected',
       statusClass: 'status-phishing',
       statusIcon: ICONS.statusPhishing,
-      bgVideoSrc: './spam_bg.mp4',
-      panelBgVideoSrc: './spam_central_bg.mp4',
+      bgVideoSrc: './animations/spam_bg.mp4',
+      panelBgVideoSrc: './animations/spam_central_bg.mp4',
       showActions: true,
     },
     [STATES.SAFE]: {
       pageTitle: 'PhishGuard – Safe Site',
       statusClass: 'status-safe',
       statusIcon: ICONS.statusSafe,
-      bgVideoSrc: './Citron.mp4',
-      panelBgVideoSrc: './blend.mp4',
+      bgVideoSrc: './animations/Citron.mp4',
+      panelBgVideoSrc: './animations/blend.mp4',
       showActions: false,
     },
     [STATES.NEUTRAL]: {
@@ -85,10 +79,10 @@
   let isFullTabStatusMode = false;
   let isPopupMode = false;
   let isDismissedForTab = false;
-  let activeInterface = 'status'; // 'status' | 'confirmation' | 'scanner'
+  let activeInterface = 'status';
   let hasHydratedInitialState = false;
   let lastVisualSignature = '';
-  let lastThemeTone = 'neutral'; // 'safe' | 'suspicious' | 'phishing' | 'neutral'
+  let lastThemeTone = 'neutral';
 
   const elements = {};
 
