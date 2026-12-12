@@ -1,9 +1,3 @@
-/**
- * PhishGuard - URL Extraction & Comprehensive Feature Analysis Module
- * Parses, normalizes (preserving raw obfuscation evidence), and extracts
- * layered security features across structure, encoding, host, PSL domain,
- * brand impersonation, keyword semantics, path/query, redirects, and protocol.
- */
 (function (root, factory) {
   let brandDetector = root.PhishGuardBrandDetector;
   if (typeof module === 'object' && module.exports && !brandDetector) {

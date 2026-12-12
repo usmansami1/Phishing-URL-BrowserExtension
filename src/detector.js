@@ -1,8 +1,3 @@
-/**
- * PhishGuard - Core Phishing Detection Engine
- * Coordinates URL feature extraction, heuristic risk scoring, optional
- * threat-intelligence lookup, and UI-ready classification reporting.
- */
 (function (root, factory) {
   let analyzer = root.PhishGuardURLAnalyzer;
   let scorer = root.PhishGuardRiskScorer;

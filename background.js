@@ -1,9 +1,3 @@
-/**
- * PhishGuard - Manifest V3 Background Service Worker
- * Coordinates navigation monitoring, URL extraction, caching, per-tab state,
- * badge indicators, full-screen phishing redirects, and Back-to-Safety navigation.
- */
-
 importScripts('./src/brandDetector.js', './src/urlAnalyzer.js', './src/ruleEngine.js', './src/riskScorer.js', './src/detector.js');
 
 'use strict';
@@ -663,7 +657,6 @@ async function navigateBackToSafety(tabId) {
       await chrome.tabs.update(tabId, { url: safeTarget });
       return safeTarget;
     } catch (_) {
-      // Fallback below
     }
   }
 
@@ -673,7 +666,6 @@ async function navigateBackToSafety(tabId) {
       await chrome.tabs.update(tabId, { url: dest });
       return dest;
     } catch (_) {
-      // Try next fallback
     }
   }
   return '';
@@ -938,7 +930,6 @@ async function openOrFocusFullTabInterface(clickedTab) {
         try {
           await chrome.windows.update(existingStatusTab.windowId, { focused: true });
         } catch (_) {
-          // Optional
         }
       }
     }

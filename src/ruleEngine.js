@@ -1,9 +1,3 @@
-/**
- * PhishGuard - Comprehensive Rule Evaluation Engine
- * Evaluates extracted URL, host, brand, keyword, path, redirect, protocol,
- * reputation, and multi-indicator combination rules with graduated thresholds
- * and full rule-level explainability metadata.
- */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) {

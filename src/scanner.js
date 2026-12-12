@@ -1,8 +1,3 @@
-/**
- * PhishGuard - Manual URL Scanner Controller
- * Reuses the shared detection engine and scoring pipeline while strictly
- * inspecting submitted URLs as text strings without network requests or navigation.
- */
 (function () {
   'use strict';
 

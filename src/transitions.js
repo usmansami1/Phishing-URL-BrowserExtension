@@ -1,8 +1,3 @@
-/**
- * PhishGuard - Smooth Interface Transition Coordinator
- * Coordinates zero-reload, dimension-preserving transitions across Safe,
- * Phishing/Suspicious, Confirmation, and Manual URL Scanner views.
- */
 (function (globalScope) {
   'use strict';
 

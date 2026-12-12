@@ -1,11 +1,3 @@
-/**
- * PhishGuard - Unicode, Punycode & Structural Obfuscation Utilities
- * Purely algorithmic, brand-free analysis for Punycode decoding (RFC 3492),
- * Unicode confusable normalization, mixed-script detection, keyword
- * substitution normalization, and mid-word digit-substitution detection.
- *
- * Uses NO stored URL lists, brand databases, or domain whitelists/blacklists.
- */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) {
@@ -18,46 +10,46 @@
   // Cyrillic, Greek, and extended Latin characters that visually resemble ASCII letters
   const CONFUSABLE_MAP = {
     // Cyrillic
-    '\u0430': 'a', '\u0410': 'a', // а
-    '\u0432': 'b', '\u0412': 'b', // в
-    '\u0435': 'e', '\u0415': 'e', // е
-    '\u0451': 'e', '\u0401': 'e', // ё
-    '\u043a': 'k', '\u041a': 'k', // к
-    '\u043c': 'm', '\u041c': 'm', // м
-    '\u043d': 'h', '\u041d': 'h', // н
-    '\u043e': 'o', '\u041e': 'o', // о
-    '\u0440': 'p', '\u0420': 'p', // р
-    '\u0441': 'c', '\u0421': 'c', // с
-    '\u0442': 't', '\u0422': 't', // т
-    '\u0443': 'y', '\u0423': 'y', // у
-    '\u0445': 'x', '\u0425': 'x', // х
-    '\u0456': 'i', '\u0406': 'i', // і
-    '\u0458': 'j', '\u0408': 'j', // ј
-    '\u0455': 's', '\u0405': 's', // ѕ
-    '\u0501': 'd', '\u0500': 'd', // ԁ
-    '\u04bb': 'h', '\u04ba': 'h', // һ
-    '\u051b': 'q',                // ԛ
-    '\u051d': 'w',                // ԝ
+    '\u0430': 'a', '\u0410': 'a',
+    '\u0432': 'b', '\u0412': 'b',
+    '\u0435': 'e', '\u0415': 'e',
+    '\u0451': 'e', '\u0401': 'e',
+    '\u043a': 'k', '\u041a': 'k',
+    '\u043c': 'm', '\u041c': 'm',
+    '\u043d': 'h', '\u041d': 'h',
+    '\u043e': 'o', '\u041e': 'o',
+    '\u0440': 'p', '\u0420': 'p',
+    '\u0441': 'c', '\u0421': 'c',
+    '\u0442': 't', '\u0422': 't',
+    '\u0443': 'y', '\u0423': 'y',
+    '\u0445': 'x', '\u0425': 'x',
+    '\u0456': 'i', '\u0406': 'i',
+    '\u0458': 'j', '\u0408': 'j',
+    '\u0455': 's', '\u0405': 's',
+    '\u0501': 'd', '\u0500': 'd',
+    '\u04bb': 'h', '\u04ba': 'h',
+    '\u051b': 'q',
+    '\u051d': 'w',
     // Greek
-    '\u03b1': 'a', '\u0391': 'a', // α
-    '\u03b2': 'b', '\u0392': 'b', // β
-    '\u03b5': 'e', '\u0395': 'e', // ε
-    '\u03b6': 'z', '\u0396': 'z', // ζ
-    '\u03b7': 'n', '\u0397': 'h', // η
-    '\u03b9': 'i', '\u0399': 'i', // ι
-    '\u03ba': 'k', '\u039a': 'k', // κ
-    '\u03bc': 'm', '\u039c': 'm', // μ
-    '\u03bd': 'v', '\u039d': 'n', // ν
-    '\u03bf': 'o', '\u039f': 'o', // ο
-    '\u03c1': 'p', '\u03a1': 'p', // ρ
-    '\u03c4': 't', '\u03a4': 't', // τ
-    '\u03c5': 'u', '\u03a5': 'y', // υ
-    '\u03c7': 'x', '\u03a7': 'x', // χ
+    '\u03b1': 'a', '\u0391': 'a',
+    '\u03b2': 'b', '\u0392': 'b',
+    '\u03b5': 'e', '\u0395': 'e',
+    '\u03b6': 'z', '\u0396': 'z',
+    '\u03b7': 'n', '\u0397': 'h',
+    '\u03b9': 'i', '\u0399': 'i',
+    '\u03ba': 'k', '\u039a': 'k',
+    '\u03bc': 'm', '\u039c': 'm',
+    '\u03bd': 'v', '\u039d': 'n',
+    '\u03bf': 'o', '\u039f': 'o',
+    '\u03c1': 'p', '\u03a1': 'p',
+    '\u03c4': 't', '\u03a4': 't',
+    '\u03c5': 'u', '\u03a5': 'y',
+    '\u03c7': 'x', '\u03a7': 'x',
     // Latin dotless / extended lookalikes
-    '\u0131': 'i', // ı
-    '\u0261': 'g', // ɡ
-    '\u217c': 'l', // ⅼ
-    '\u2174': 'v', // ⅴ
+    '\u0131': 'i',
+    '\u0261': 'g',
+    '\u217c': 'l',
+    '\u2174': 'v',
   };
 
   const LOOKALIKE_DIGIT_HINTS = {
